@@ -1,0 +1,12 @@
+{
+  "name": "short5-tests",
+  "version": "1.0.0",
+  "description": "Cypress tests for Short Assignment 5 (React Router integration).",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  }
+}
